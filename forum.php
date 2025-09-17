@@ -16,7 +16,7 @@ if (file_exists($file)) {
 <body>
     <h1>Témák</h1>
     <form method="post" action="save.php">
-    <textarea name="tema" id="list" rows="20" colls="30"><?php echo htmlspecialchars($data['tema'] ?? ''); ?></textarea>
+    <input name="tema" id="" rows="20" colls="30" value=""></input> 
     <input type="submit" value="save">
     </form>
 </body>
