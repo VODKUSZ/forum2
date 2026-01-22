@@ -16,7 +16,7 @@ if (file_exists($file)) {
 <body>
     <h1>Témák</h1>
     <form method="post" action="save.php">
-    <input name="tema" id="" rows="20" colls="30" value=""></input> 
+    <textarea name="topic" id="topic" rows="4" cols="30"></textarea>
     <input type="submit" value="save">
     </form>
 </body>
